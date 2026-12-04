@@ -1,6 +1,6 @@
 # ciencio-web
 
-Site de apresentação do **ciênc.io**, app para iPhone com curiosidades científicas em português.
+Site de portfólio do **ciênc.io**, app de curiosidades científicas em português (Android, com código aberto, e uma versão para iPhone feita no Apple Developer Academy).
 
 É um site estático (HTML e CSS, sem build), publicado pelo GitHub Pages.
 
@@ -20,9 +20,9 @@ python3 -m http.server 8000
 
 e acesse `http://localhost:8000`. Prefira o servidor: abrindo o arquivo direto do disco, os links "Início" (`./`) mostram a pasta em vez da página.
 
-## Páginas para a App Store
+## Páginas de privacidade e suporte
 
-A App Store pede dois links, que o app também abre na tela de Ajustes:
+O app abre estas páginas na tela de Ajustes:
 
 - `privacidade.html`: política de privacidade (o app não coleta dados; tudo fica no aparelho).
 - `suporte.html`: perguntas frequentes e contato com o desenvolvedor.
@@ -33,4 +33,4 @@ As duas usam o estilo de `documento.css`. Se a política mudar, atualize a data 
 
 - **Não renomeie as páginas nem mude o domínio sem atualizar os apps.** Os apps iOS e Android abrem `suporte.html` e `privacidade.html` por endereço fixo (em `Preferencias.swift` e `Preferencias.kt`), e a página da loja também aponta para elas.
 - **O site não carrega nada de terceiros.** As fontes Inter e Space Grotesk ficam em `fonts/` (licença OFL, textos na mesma pasta), e uma política de segurança (`Content-Security-Policy`) em cada página bloqueia scripts e recursos externos. Se precisar de algo externo, ajuste essa linha e a seção "Este site" da política de privacidade.
-- **A política de privacidade descreve o app para iPhone.** Antes de publicar o app Android, ela e a página de suporte precisam mencionar o Android (tradução pelo ML Kit do Google e instruções próprias).
+- **A política de privacidade e o suporte descrevem o app Android**, distribuído pelas releases do `ciencio-android`. Se o app mudar o que faz com dados (um serviço novo, por exemplo), atualize a política e a data no topo antes de lançar a versão.
